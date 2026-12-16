@@ -16,7 +16,12 @@ services:
       # App
       ACCESS_CODE: ${ACCESS_CODE:-}
       KEY_VAULTS_SECRET: ${KEY_VAULTS_SECRET:?KEY_VAULTS_SECRET must be set in .env}
-      INTERNAL_APP_URL: ${INTERNAL_APP_URL:-http://localhost:3210}
+      AGENT_RUNTIME_MODE: ${AGENT_RUNTIME_MODE:-}
+      # QStash (Cron & Workflows)
+      QSTASH_URL: ${QSTASH_URL:-}
+      QSTASH_TOKEN: ${QSTASH_TOKEN:-}
+      QSTASH_CURRENT_SIGNING_KEY: ${QSTASH_CURRENT_SIGNING_KEY:-}
+      QSTASH_NEXT_SIGNING_KEY: ${QSTASH_NEXT_SIGNING_KEY:-}
       # Auth
       AUTH_SECRET: ${AUTH_SECRET:?AUTH_SECRET must be set in .env}
       ENABLE_OIDC: ${ENABLE_OIDC:-1}
