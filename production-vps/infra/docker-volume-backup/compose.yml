@@ -12,7 +12,6 @@ services:
       - ../backup-files:/archive
       - ttrss-postgres-data:/backup/ttrss-postgres-data:ro
       - rsshub-redis-data:/backup/rsshub-redis-data:ro
-      - lobechat-db:/backup/lobechat-db:ro
 
 volumes:
   ttrss-postgres-data:
@@ -20,9 +19,6 @@ volumes:
     external: true
   rsshub-redis-data:
     name: ${RSSHUB_REDIS_DATA_NAME:-rsshub-redis-data}
-    external: true
-  lobechat-db:
-    name: ${LOBECHAT_PGVECTOR_DATA_NAME:-lobechat-db}
     external: true
 
 networks:

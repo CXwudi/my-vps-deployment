@@ -117,8 +117,6 @@ services:
       retries: 10
     networks:
       - default
-    labels:
-      - docker-volume-backup.stop-during-backup=lobechat-db
 
   redis:
     image: redis:alpine
@@ -137,8 +135,6 @@ services:
       retries: 10
     networks:
       - default
-    labels:
-      - docker-volume-backup.stop-during-backup=lobechat-redis
 
   search:
     image: searxng/searxng:latest

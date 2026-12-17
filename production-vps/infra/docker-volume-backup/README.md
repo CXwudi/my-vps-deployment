@@ -20,10 +20,6 @@ The following Docker volumes must already exist before the backup service starts
 
 - `ttrss-postgres-data`
 - `rsshub-redis-data`
-- `lobechat-db`
-
-The LobeChat variable names still use `PGVECTOR` in places because the earlier
-backup config used that name. The actual current Docker volume is `lobechat-db`.
 
 ## Environment setup
 

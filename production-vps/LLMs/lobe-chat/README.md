@@ -56,7 +56,6 @@ provider keys, auth secrets, database passwords, or S3 credentials.
   - `lobechat-redis` for Redis append-only data.
   - `lobechat-searxng-data` for SearXNG settings.
 
-
 ## Operations
 
 List recipes:
@@ -99,9 +98,6 @@ does not prune Docker volumes or networks.
 The `backup` and `restore` recipes operate named Docker volumes by creating
 containers and copying volume contents. They change live service state, so run
 them only during a planned maintenance window.
-
-The infrastructure backup service also uses labels on `lobechat-db` and
-`lobechat-redis` to stop containers during scheduled backups.
 
 ## SearXNG note
 
